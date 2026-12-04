@@ -15,7 +15,7 @@
     "commands": [
       {
         "command": "git-visualizer.helloWorld",
-        "title": "Hello World"
+        "title": "Git Visualizer: Open Graph"
       }
     ]
   },
